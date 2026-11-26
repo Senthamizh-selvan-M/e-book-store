@@ -1,0 +1,28 @@
+# Build output / IDE
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.log
+logs/
+
+# Secrets and local configuration (never commit)
+.env
+.env.*
+*.pem
+*.key
+application-local.properties
+application-local.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tooling and the capstone brief (not part of the deliverable)
+.bob/
+.tmp/
+*.pptx
+*.pdf
